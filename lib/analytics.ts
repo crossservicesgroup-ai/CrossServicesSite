@@ -22,6 +22,7 @@ export const analyticsEnabled = process.env.NODE_ENV === "production";
 export type AnalyticsEvent =
   | "quote_submitted"
   | "contact_submitted"
+  | "application_submitted"
   | "phone_click";
 
 /**
