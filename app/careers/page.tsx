@@ -14,7 +14,7 @@ export default function CareersPage() {
   return (
     <Section tone="paper" labelledBy="apply-heading">
       <div className="max-w-3xl">
-        <SectionHeader id="apply-heading" title="Join the Cross Services Team" />
+        <SectionHeader id="apply-heading" title="Join the Cross Services Group Team" />
         <div className="mt-4 flex max-w-[68ch] flex-col gap-4 text-[17px] text-muted">
           <p>
             We&rsquo;re always looking for motivated, dependable individuals who take pride in
