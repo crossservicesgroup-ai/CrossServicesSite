@@ -138,7 +138,7 @@ export const team: TeamMember[] = [
     id: "carolyn-almonte",
     name: "Carolyn Almonte",
     title: "Furies Cape Cod Cleaning & Linen Services",
-    photo: null, // [NEEDS INPUT] headshot
+    photo: "/images/team/carolyn-almonte.jpg",
     bio: null, // [NEEDS INPUT] bio
     isDivisionHead: true,
   },
