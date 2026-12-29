@@ -139,7 +139,7 @@ export const team: TeamMember[] = [
     name: "Carolyn Almonte",
     title: "Furies Cape Cod Cleaning & Linen Services",
     photo: "/images/team/carolyn-almonte.jpg",
-    bio: null, // [NEEDS INPUT] bio
+    bio: "Carolyn has been a valued member of the Furies team for many years, bringing extensive experience, dedication, and a hands-on approach to managing the company's cleaning services and linen rentals. Her knowledge of day-to-day operations and commitment to keeping everything running smoothly make her an important part of the team.\n\nWith her in-depth understanding of both services, Carolyn takes pride in ensuring customers receive reliable, high-quality service. Her dedication and familiarity with the business have made her a trusted resource for both clients and colleagues.",
     isDivisionHead: true,
   },
 ];
