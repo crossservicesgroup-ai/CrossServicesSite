@@ -70,7 +70,7 @@ export const team: TeamMember[] = [
     name: "Marcio De Arruda",
     title: "Power Washing, Window Cleaning, Gutter Cleaning",
     photo: null, // [NEEDS INPUT] headshot
-    bio: null, // [NEEDS INPUT] bio
+    bio: "Marcio de Arruda manages the Power Washing, Window Cleaning, and Gutter Cleaning Division at Cross Services Group. Having been with the company for many years, Marcio brings extensive experience, industry knowledge, and a thorough understanding of the services his division provides. His years of hands-on experience and familiarity with the business allow him to oversee daily operations and ensure projects are completed with care and attention to detail.\n\nMarcio takes pride in leading his team, delivering dependable service, and maintaining strong customer relationships. Through his experience and leadership, Marcio helps ensure the division continues to provide reliable, high-quality service to its customers.",
     isDivisionHead: true,
   },
   {
