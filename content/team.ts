@@ -94,7 +94,7 @@ export const team: TeamMember[] = [
     name: "Eddie Varmente",
     title: "Irrigation",
     photo: null, // [NEEDS INPUT] headshot
-    bio: null,
+    bio: "Eddie Varmente leads the Irrigation Division at Cross Services Group, bringing extensive hands-on experience and industry knowledge to the team. With years of experience in the field, Eddie has developed a strong understanding of irrigation systems, installation, maintenance, troubleshooting, and seasonal services. His practical expertise and attention to detail help ensure every project is completed efficiently and to the highest standards.\n\nEddie takes pride in delivering dependable service and quality solutions, helping customers maintain reliable, well-functioning irrigation systems. His expertise and commitment to customer satisfaction make him an integral part of the Cross Services Group team.",
     isDivisionHead: true,
   },
   {
@@ -139,7 +139,7 @@ export const team: TeamMember[] = [
     name: "Carolyn Almonte",
     title: "Furies Cape Cod Cleaning & Linen Services",
     photo: "/images/team/carolyn-almonte.jpg",
-    bio: "Carolyn has been a valued member of the Furies team for many years, bringing extensive experience, dedication, and a hands-on approach to managing the company's cleaning services and linen rentals. Her knowledge of day-to-day operations and commitment to keeping everything running smoothly make her an important part of the team.\n\nWith her in-depth understanding of both services, Carolyn takes pride in ensuring customers receive reliable, high-quality service. Her dedication and familiarity with the business have made her a trusted resource for both clients and colleagues.",
+    bio: "Carolyn has been a valued member of the Furies team for many years, bringing extensive experience, dedication, and a hands-on approach to managing the company's cleaning services and linen rentals. Her knowledge of day-to-day operations and commitment to keeping everything running smoothly make her an important part of the team.\n\nWith her in-depth understanding of both services, Carolyn takes pride in ensuring customers receive reliable, high-quality service. Her experience, attention to detail, and commitment to customer satisfaction help ensure the cleaning and linen rental services continue to meet the needs of every client.",
     isDivisionHead: true,
   },
 ];
